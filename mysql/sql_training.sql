@@ -41,7 +41,6 @@ CREATE TABLE emp_schema (
  city VARCHAR(40) DEFAULT 'Bangalore'
 );
 
-
 ALTER TABLE emp_schema ADD phone VARCHAR(15);
 ALTER TABLE emp_schema MODIFY phone VARCHAR(20);
 ALTER TABLE emp_schema RENAME COLUMN phone TO mobile;
@@ -315,7 +314,5 @@ START TRANSACTION;
 SELECT * FROM bank_accounts WHERE account_id = 1
 FOR UPDATE;
 ROLLBACK;
-
-
 
 
